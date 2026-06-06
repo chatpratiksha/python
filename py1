@@ -1,4 +1,0 @@
-
-person = {"Name": "Pratiksha","age": 17, "Work": "Student"}
-
-print(person)
