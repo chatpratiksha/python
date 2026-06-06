@@ -1,5 +1,4 @@
 
-a = (1,2,3,4)
-b = (2,4,6,8)
+person = {"Name": "Pratiksha","age": 17, "Work": "Student"}
 
-print(3 in b)
+print(person)
