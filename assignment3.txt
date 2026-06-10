@@ -1,0 +1,420 @@
+
+----------Mean-----------
+
+1)Find the mean of:
+[10,20,30,40,50]
+->
+Mean = Sum of elements / no of element
+Mean = 10+20+30+40+50 / 5 
+Mean = 150 / 5
+Mean = 30
+
+
+2)Find the mean of:
+[5,10,15,20]
+->
+Mean = Sum of elements / no of element
+Mean = 5+10+15+20 / 4 
+Mean = 50 / 4
+Mean = 12.5
+
+
+3)Find the mean of:
+[12,18,24,30,36]
+->
+Mean = Sum of elements / no of element
+Mean = 12+18+24+30+36 / 5 
+Mean = 120 / 5
+Mean = 24
+
+
+4)Find the mean of:
+[8,16,24,32]
+->
+Mean = Sum of elements / no of element
+Mean = 8+16+24+32 / 4 
+Mean = 80 / 4
+Mean = 20
+
+
+5)Find the mean of:
+[25,35,45,55,65]
+->
+Mean = Sum of elements / no of element
+Mean = 25+35+45+55+65 / 5 
+Mean = 255 / 5
+Mean = 45
+
+
+-------------Median----------
+
+1)Find of median of:
+[10,20,30,40,50]
+->
+Median = 30
+
+
+2)Find of median of:
+[5,10,15,20]
+->
+Median = 10+15 / 2
+Median = 12.5
+
+
+3)Find of median of:
+[12,18,24,30,36]
+->
+Median = 24
+
+
+4)Find of median of:
+[8,16,24,32]
+->
+Median = 16+24 / 2
+Median = 20
+
+
+5)Find of median of:
+[25,35,45,55,65]
+->
+Median = 45
+
+
+-----------Mode-----------------
+
+1)Find mode of: 
+[10, 20, 20, 30, 40]
+->
+Mode = 20
+
+
+2)Find mode of: 
+[5, 5, 10, 15, 20]
+->
+Mode = 5
+
+
+3)Find mode of:
+[7, 8, 8, 9, 10]
+->
+Mode = 8
+
+
+4)Find mode of:
+[25, 25, 30, 35, 40]
+->
+Mode = 25
+
+
+5)Find mode of:
+[1, 2, 2, 3, 4]
+->
+Mode = 2
+
+
+---------------variance------------
+
+1. Variance of [2, 4, 6]
+
+Mean = (2 + 4 + 6) / 3 = 4
+
+x	x - Mean	(x - Mean)²
+2	-2		4
+4	0		0
+6	2		4
+
+Σ(x - Mean)² = 8
+Variance = 8 / 3 = 2.67
+Answer: 2.67
+
+
+2. Variance of [10, 20, 30]
+
+Mean = (10 + 20 + 30) / 3 = 20
+
+x	x - Mean	(x - Mean)²
+10	-10		100
+20	0		0
+30	10		100
+
+Σ(x - Mean)² = 200
+Variance = 200 / 3 = 66.67
+Answer: 66.67
+
+
+3. Variance of [5, 5, 5]
+
+Mean = (5 + 5 + 5) / 3 = 5
+
+x	x - Mean	(x - Mean)²
+5	0		0
+5	0		0
+5	0		0
+
+Σ(x - Mean)² = 0
+Variance = 0 / 3 = 0
+Answer: 0
+
+
+4. Variance of [1, 3, 5]
+
+Mean = (1 + 3 + 5) / 3 = 3
+
+x	x - Mean	(x - Mean)²
+1	-2		4
+3	0		0
+5	2		4
+
+Σ(x - Mean)² = 8
+Variance = 8 / 3 = 2.67
+Answer: 2.67
+
+
+5. Variance of [4, 8, 12]
+
+Mean = (4 + 8 + 12) / 3 = 8
+
+x	x - Mean	(x - Mean)²
+4	-4		16
+8	0		0
+12	4		16
+
+Σ(x - Mean)² = 32
+Variance = 32 / 3 = 10.67
+Answer: 10.67
+
+
+-------------Standard Deviation------------
+
+1. Standard Deviation of [2, 4, 6]
+
+Mean = (2 + 4 + 6) / 3 = 4
+Variance
+x	x - Mean	(x - Mean)²
+2	-2		4
+4	0		0
+6	2		4
+
+Σ(x - Mean)² = 8
+Variance = 8/3 = 2.67
+SD= Square root of 2.67
+SD = 1.63
+Answer: Variance = 2.67, SD = 1.63
+
+
+
+2. Standard Deviation of [10, 20, 30]
+
+Mean = (10 + 20 + 30)/3 = 20
+Variance
+x	x - Mean	(x - Mean)²
+10	-10		100
+20	0		0
+30	10		100
+
+Σ(x - Mean)² = 200
+Variance = 200/3 = 66.67
+SD= Square root of 66.67
+SD = 8.16
+Answer: Variance = 66.67, SD = 8.16
+
+
+
+3. Standard Deviation of [5, 5, 5]
+
+Mean = (5 + 5 + 5)/3 = 5
+Variance
+x	x - Mean	(x - Mean)²
+5	0		0
+5	0		0
+5	0		0
+
+Σ(x - Mean)² = 0
+Variance = 0/3 = 0
+SD= Square root of 0
+SD = 0
+Answer: Variance = 0, SD = 0
+
+
+4. Standard Deviation of [1, 3, 5]
+
+Mean = (1 + 3 + 5)/3 = 3
+Variance
+x	x - Mean	(x - Mean)²
+1	-2		4
+3	0		0
+5	2		4
+
+Σ(x - Mean)² = 8
+Variance = 8/3 = 2.67
+SD= Square root of 2.67
+SD = 1.63
+Variance = 2.67, SD = 1.63
+
+
+5. Standard Deviation of [4, 8, 12]
+
+Mean = (4 + 8 + 12)/3 = 8
+Variance
+x	x - Mean	(x - Mean)²
+4	-4		16
+8	0		0
+12	4		16
+
+Σ(x - Mean)² = 32
+Variance = 32/3 = 10.67
+SD= square root of 10.67	
+SD = 3.27
+Answer: Variance = 10.67, SD = 3.27
+
+
+----------------Quartiles----------------
+
+1. Find Q1, Q2, and Q3 for [10, 20, 30, 40, 50, 60, 70, 80]
+
+Find Q2 (Median)
+Q2 = (40 + 50) / 2 = 45
+
+Find Q1
+Lower Half = [10, 20, 30, 40]
+Q1 = (20 + 30) / 2 = 25
+
+Find Q3
+Upper Half = [50, 60, 70, 80]
+Q3 = (60 + 70) / 2 = 65
+
+Answer: Q1 = 25, Q2 = 45, Q3 = 65
+
+
+
+2. Find Q1, Q2, and Q3 for [5, 10, 15, 20, 25, 30, 35, 40]
+
+Find Q2
+Q2 = (20 + 25) / 2 = 22.5
+
+Find Q1
+Lower Half = [5, 10, 15, 20]
+Q1 = (10 + 15) / 2 = 12.5
+
+find Q3
+Upper Half = [25, 30, 35, 40]
+Q3 = (30 + 35) / 2 = 32.5
+
+Answer: Q1 = 12.5, Q2 = 22.5, Q3 = 32.5
+
+
+
+3. Find Q1, Q2, and Q3 for [2, 4, 6, 8, 10, 12, 14, 16]
+
+Find Q2
+Q2 = (8 + 10) / 2 = 9
+
+find Q1
+Lower Half = [2, 4, 6, 8]
+Q1 = (4 + 6) / 2 = 5
+
+Find Q3
+Upper Half = [10, 12, 14, 16]
+Q3 = (12 + 14) / 2 = 13
+
+Answer: Q1 = 5, Q2 = 9, Q3 = 13
+
+
+
+4. Find Q1, Q2, and Q3 for [1, 2, 3, 4, 5, 6, 7, 8]
+
+Find Q2
+Q2 = (4 + 5) / 2 = 4.5
+
+Find Q1
+Lower Half = [1, 2, 3, 4]
+Q1 = (2 + 3) / 2 = 2.5
+
+Find Q3
+Upper Half = [5, 6, 7, 8]
+Q3 = (6 + 7) / 2 = 6.5
+
+Answer: Q1 = 2.5, Q2 = 4.5, Q3 = 6.5
+
+
+
+5. Find Q1, Q2, and Q3 for [12, 24, 36, 48, 60, 72, 84, 96]
+
+Find Q2
+Q2 = (48 + 60) / 2 = 54
+
+Find Q1
+Lower Half = [12, 24, 36, 48]
+Q1 = (24 + 36) / 2 = 30
+
+Find Q3
+Upper Half = [60, 72, 84, 96]
+Q3 = (72 + 84) / 2 = 78
+
+Answer: Q1 = 30, Q2 = 54, Q3 = 78
+
+
+-----------------Percentiles-------------------
+
+
+1. Find the 25th Percentile of [10, 20, 30, 40, 50]
+
+Data: 10, 20, 30, 40, 50
+n = 5
+Position = (25/100) × (5 + 1)
+= 0.25 × 6
+= 1.5
+
+25th Percentile lies between 1st and 2nd values.
+= (10 + 20) / 2
+= 15
+Answer: 15
+
+
+
+2. Find the 50th Percentile of [5, 10, 15, 20, 25]
+Data: 5, 10, 15, 20, 25
+
+50th Percentile = Median
+= 15
+Answer: 15
+
+
+
+3. Find the 75th Percentile of [2, 4, 6, 8, 10]
+n = 5
+
+Position = (75/100) × (5 + 1)
+= 0.75 × 6
+= 4.5
+
+Between 4th and 5th values
+= (8 + 10) / 2
+= 9
+Answer: 9
+
+
+
+4. Find the 90th Percentile of [10, 20, 30, 40, 50]
+n = 5
+
+Position = (90/100) × (5 + 1)
+= 0.90 × 6
+= 5.4
+Near the 5th value
+≈ 50
+Answer: 50
+
+
+
+5. Find the 60th Percentile of [12, 24, 36, 48, 60]
+n = 5
+
+Position = (60/100) × (5 + 1)
+= 0.60 × 6
+= 3.6
+
+Between 3rd and 4th values
+= 36 + 0.6 × (48 − 36)
+= 36 + 7.2
+= 43.2
